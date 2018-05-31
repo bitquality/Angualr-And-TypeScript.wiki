@@ -7,4 +7,4 @@ Angular is a modern framework built entirely in TypeScript, and as a result, usi
 The Angular documentation not only supports TypeScript as a first-class citizen but uses it as its primary language. [https://angular.io/](https://angular.io/) 
 
 
-npm install -g @angular/cli
+`npm install -g @angular/cli`
