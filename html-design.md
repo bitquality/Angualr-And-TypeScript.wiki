@@ -1,4 +1,5 @@
-            <!DOCTYPE html>
+
+
             <html>
 
             <head>
@@ -20,39 +21,39 @@
 
 
                     /* ul {
-                        list-style-type: none;
-                        margin: 0;
-                        padding: 0;
-                        width: 200px;
-                        background-color: #f1f1f1;
-                        border: 1px solid #555;
-                    }
+                                    list-style-type: none;
+                                    margin: 0;
+                                    padding: 0;
+                                    width: 200px;
+                                    background-color: #f1f1f1;
+                                    border: 1px solid #555;
+                                }
 
-                    li a {
-                        display: block;
-                        color: #000;
-                        padding: 8px 16px;
-                        text-decoration: none;
-                    }
+                                li a {
+                                    display: block;
+                                    color: #000;
+                                    padding: 8px 16px;
+                                    text-decoration: none;
+                                }
 
-                    li {
-                        text-align: center;
-                        border-bottom: 1px solid #555;
-                    }
+                                li {
+                                    text-align: center;
+                                    border-bottom: 1px solid #555;
+                                }
 
-                    li:last-child {
-                        border-bottom: none;
-                    }
+                                li:last-child {
+                                    border-bottom: none;
+                                }
 
-                    li active {
-                        background-color: #4CAF50;
-                        color: white;
-                    }
+                                li active {
+                                    background-color: #4CAF50;
+                                    color: white;
+                                }
 
-                    li hover:not(.active) {
-                        background-color: #555;
-                        color: white;
-                    } */
+                                li hover:not(.active) {
+                                    background-color: #555;
+                                    color: white;
+                                } */
 
                     .newbtn {
                         background-color: #4CAF50;
@@ -87,12 +88,12 @@
                     }
 
                     .container-left-div {
-                        background-color: white;
-                        width: 24%;
+                        background-color: green;
+                        width: 25%;
                         margin-bottom: 10%;
                         float: left;
-                        position:relative;
-                        border-right: 2px solid black;
+                        position: relative;
+                        /* border-right: 2px solid black; */
                     }
 
                     .container-right-div {
@@ -224,7 +225,14 @@
                             <p>Standing on the River Thames, London has been a major settlement for two millennia, its history going back
                                 to its founding by the Romans, who named it Londinium.</p>
 
-
+                            <p>London is the capital city of England. It is the most populous city in the United Kingdom, with a metropolitan
+                                area of over 13 million inhabitants.</p>
+                            <p>Standing on the River Thames, London has been a major settlement for two millennia, its history going back
+                                to its founding by the Romans, who named it Londinium.</p>
+                            <p>London is the capital city of England. It is the most populous city in the United Kingdom, with a metropolitan
+                                area of over 13 million inhabitants.</p>
+                            <p>Standing on the River Thames, London has been a major settlement for two millennia, its history going back
+                                to its founding by the Romans, who named it Londinium.</p>
                         </div>
 
                     </div>
