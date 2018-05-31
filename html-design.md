@@ -1,208 +1,251 @@
-<!DOCTYPE html>
-<html>
+`<!DOCTYPE html>`
+`<html>`
 
-<head>
-    <style>
-        ul#horizontal-list {
-            min-width: 696px;
-            list-style: none;
-            padding-top: 20px;
-        }
+`<head>`
+    `<style>`
+        `html,`
+        `body {`
+            `height: 100%;`
+        `}`
 
-        ul#horizontal-list li {
-            display: inline;
-        }
+        `ul#horizontal-list {`
+            `min-width: 696px;`
+            `list-style: none;`
+            `padding-top: 20px;`
+        `}`
 
-
-        /* ul {
-            list-style-type: none;
-            margin: 0;
-            padding: 0;
-            width: 200px;
-            background-color: #f1f1f1;
-            border: 1px solid #555;
-        }
-
-        li a {
-            display: block;
-            color: #000;
-            padding: 8px 16px;
-            text-decoration: none;
-        }
-
-        li {
-            text-align: center;
-            border-bottom: 1px solid #555;
-        }
-
-        li:last-child {
-            border-bottom: none;
-        }
-
-        li active {
-            background-color: #4CAF50;
-            color: white;
-        }
-
-        li hover:not(.active) {
-            background-color: #555;
-            color: white;
-        } */
-
-        newbtn {
-            height: 42px;
-            border: 1px solid #58a3c7;
-            background-color: #58a3c7;
-            font: italic 18px/40px Arial, sans-serif;
-            color: black;
-            margin: 0;
-            padding: 0;
-            cursor: pointer;
-        }
-
-        .content-left-div {
-            float: left;
-            width: 20%;
-            background-color: linen;
-            height: 100%;
-        }
-
-        .content-right-div {
-            background-color: lime;
-            width: 80%;
-            height: 100%;
-            float: right;
-        }
-
-        .centered {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            text-align: center;
-        }
-
-        .centered img {
-            width: 150px;
-            border-radius: 50%;
-        }
-
-        div.main-container {
-            width: 100%;
-            height: 100%;
-            border: 1px solid gray;
-        }
-
-        header,
-        footer {
-            padding: 1em;
-            color: white;
-            background-color: green;
-            clear: right;
-            text-align: center;
-        }
-
-        nav {
-            float: left;
-            /* max-width: 160px; */
-            width: 30%;
-            margin: 0;
-            padding: 1em;
-        }
-
-        nav ul {
-            list-style-type: none;
-            padding: 0;
-        }
-
-        nav ul a {
-            text-decoration: none;
-        }
-
-        article {
-            margin-left: 170px;
-            border-left: 1px solid gray;
-            padding: 1em;
-            overflow: hidden;
-            bottom: 0px;
-            top: 0px;
-        }
-    </style>
-</head>
-
-<body>
+        `ul#horizontal-list li {`
+            `display: inline;`
+        `}`
 
 
-    <header>
-        <div class="header-content-top">
-            <h1>CaptureTest - An exploratory testing tool for Web and Selenium users.</h1>
-        </div>
-    </header>
-    <div>
-        <div>
+        `/* ul {`
+            `list-style-type: none;`
+            `margin: 0;`
+            `padding: 0;`
+            `width: 200px;`
+            `background-color: #f1f1f1;`
+            `border: 1px solid #555;`
+        `}`
 
-            <div class="content-left-div">
-                <div>
-                    <button type="button">+ New Test</button>
-                </div>
-                <div>
-                    <ul role="menu" style="list-style-type: none;">
+        `li a {`
+            `display: block;`
+            `color: #000;`
+            `padding: 8px 16px;`
+            `text-decoration: none;`
+        `}`
 
-                        <li>
-                            <input type="checkbox" class="toggle">
-                            <span id="task-1" contenteditable="false" spellcheck="false" class="task-title">Launch app</span>
-                            <a href="#" class="remove">delete</a>
-                            <a href="#" class="edit">edit</a>
-                        </li>
-                        <li>
-                            <input type="checkbox" class="toggle">
-                            <span id="task-1" contenteditable="false" spellcheck="false" class="task-title">Test Transfer</span>
-                            <a href="#" class="remove">delete</a>
-                            <a href="#" class="edit">edit</a>
-                        </li>
-                        <li>
-                            <input type="checkbox" class="toggle">
-                            <span id="task-1" contenteditable="false" spellcheck="false" class="task-title">Test Preferences</span>
-                            <a href="#" class="remove">delete</a>
-                            <a href="#" class="edit">edit</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
+        `li {`
+            `text-align: center;`
+            `border-bottom: 1px solid #555;`
+        `}`
+
+        `li:last-child {`
+            `border-bottom: none;`
+        `}`
+
+        `li active {`
+            `background-color: #4CAF50;`
+            `color: white;`
+        `}`
+
+        `li hover:not(.active) {`
+            `background-color: #555;`
+            `color: white;`
+        `} */`
+
+        `.newbtn {`
+            `background-color: #4CAF50;`
+            `border-color: #1fae52;`
+            `width: 80px;`
+            `height: 30px;`
+            `margin: 10px 10px;`
+            `color: #ffffff;`
+            `float: right;`
+            `font-family: gotham, helvetica, arial, sans-serif;`
+            `font-style: normal;`
+            `font-weight: 500;`
+        `}`
+
+        `.testlist-top {`
+            `float: right;`
+            `width: 100%;`
+            `height: 40px;`
+
+        `}`
+
+        `.testlist-bottom {`
+            `float: left;`
+            `width: 100%;`
+            `height: 100%;`
+
+        `}`
+
+        `.container {`
+
+            `height: auto;`
+        `}`
+
+        `.container-left-div {`
+            `background-color: white;`
+            `width: 24%;`
+            `margin-bottom: 10%;`
+            `float: left;`
+            `position:relative;`
+            `border-right: 2px solid black;`
+        `}`
+
+        `.container-right-div {`
+            `background-color: lightblue;`
+            `width: 75%;`
+            `height: auto;`
+            `float: right;`
+            `display: table-row;`
+        `}`
+
+        `.centered {`
+            `position: absolute;`
+            `top: 50%;`
+            `left: 50%;`
+            `transform: translate(-50%, -50%);`
+            `text-align: center;`
+        `}`
+
+        `.centered img {`
+            `width: 150px;`
+            `border-radius: 50%;`
+        `}`
+
+        `div.main-container {`
+            `width: 100%;`
+            `height: 100%;`
+            `border: 1px solid gray;`
+        `}`
+
+        `header,`
+        `footer {`
+            `padding: 1em;`
+            `color: white;`
+            `background-color: grey;`
+            `clear: right;`
+            `text-align: center;`
+        `}`
+
+        `nav {`
+            `float: left;`
+            `/* max-width: 160px; */`
+            `width: 30%;`
+            `margin: 0;`
+            `padding: 1em;`
+        `}`
+
+        `nav ul {`
+            `list-style-type: none;`
+            `padding: 0;`
+        `}`
+
+        `nav ul a {`
+            `text-decoration: none;`
+        `}`
+
+        `article {`
+            `margin-left: 170px;`
+            `border-left: 1px solid gray;`
+            `padding: 1em;`
+            `overflow: hidden;`
+            `bottom: 0px;`
+            `top: 0px;`
+        `}`
+    `</style>`
+`</head>`
+
+`<body>`
 
 
-            <div class="content-right-div">
-                <h1>London</h1>
-                <p>London is the capital city of England. It is the most populous city in the United Kingdom, with a metropolitan
-                    area of over 13 million inhabitants.</p>
-                <p>Standing on the River Thames, London has been a major settlement for two millennia, its history going back
-                    to its founding by the Romans, who named it Londinium.</p>
-                <p>London is the capital city of England. It is the most populous city in the United Kingdom, with a metropolitan
-                    area of over 13 million inhabitants.</p>
-                <p>Standing on the River Thames, London has been a major settlement for two millennia, its history going back
-                    to its founding by the Romans, who named it Londinium.</p>
+    `<header>`
+        `<div class="header-content-top">`
+            `<!-- <h1>CaptureTest - An exploratory testing tool for Web and Selenium users.</h1> -->`
+            `<h1>test</h1>`
 
-            </div>
+        `</div>`
+    `</header>`
 
-        </div>
+    `<div>`
+        `<!-- http://jsfiddle.net/MsgrF/ -->`
+        `<div class="container">`
 
-        <footer>
-            <ul id="horizontal-list">
-                <li>
-                    <a href="about.html">About</a>
-                </li>
-                <li>
-                    <a href="contact.html">Contact</a>
-                </li>
-                <li>
-                    <a href="mailto:bitquality@outlook.com">bitquality@outlook.com</a>
-                </li>
-            </ul>
-            <p>© Copyright &copy; BitQuality Technologies Ltd.</p>
+            `<div class="container-left-div">`
+                `<div class="testlist-top">`
+                    `<button type="button" class="newbtn" title="Click to create a new test">+ New Test</button>`
+                `</div>`
+                `<div class="testlist-bottom">`
+                    `<ul role="menu" style="list-style-type: none;">`
 
-        </footer>
+                        `<li>`
+                            `<input type="checkbox" class="toggle">`
+                            `<span id="task-1" contenteditable="false" spellcheck="false" class="task-title">Launch app</span>`
+                            `<a href="#" class="remove">delete</a>`
+                            `<a href="#" class="edit">edit</a>`
+                        `</li>`
+                        `<li>`
+                            `<input type="checkbox" class="toggle">`
+                            `<span id="task-1" contenteditable="false" spellcheck="false" class="task-title">Test Transfer</span>`
+                            `<a href="#" class="remove">delete</a>`
+                            `<a href="#" class="edit">edit</a>`
+                        `</li>`
+                        `<li>`
+                            `<input type="checkbox" class="toggle">`
+                            `<span id="task-1" contenteditable="false" spellcheck="false" class="task-title">Test Preferences</span>`
+                            `<a href="#" class="remove">delete</a>`
+                            `<a href="#" class="edit">edit</a>`
+                        `</li>`
+                        `<li>`
+                            `<input type="checkbox" class="toggle">`
+                            `<span id="task-1" contenteditable="false" spellcheck="false" class="task-title">Test Preferences</span>`
+                            `<a href="#" class="remove">delete</a>`
+                            `<a href="#" class="edit">edit</a>`
+                        `</li>`
+                        `<li>`
+                            `<input type="checkbox" class="toggle">`
+                            `<span id="task-1" contenteditable="false" spellcheck="false" class="task-title">Test Preferences</span>`
+                            `<a href="#" class="remove">delete</a>`
+                            `<a href="#" class="edit">edit</a>`
+                        `</li>`
+                    `</ul>`
+                `</div>`
 
-    </div>
-</body>
+            `</div>`
 
-</html>
+
+            `<div class="container-right-div">`
+                `<h1>London</h1>`
+                `<p>London is the capital city of England. It is the most populous city in the United Kingdom, with a metropolitan`
+                    `area of over 13 million inhabitants.</p>`
+                `<p>Standing on the River Thames, London has been a major settlement for two millennia, its history going back`
+                    `to its founding by the Romans, who named it Londinium.</p>`
+
+
+            `</div>`
+
+        `</div>`
+    `</div>`
+    `<footer>`
+        `<ul id="horizontal-list">`
+            `<li>`
+                `<a href="about.html">About</a>`
+            `</li>`
+            `<li>`
+                `<a href="contact.html">Contact</a>`
+            `</li>`
+            `<li>`
+                `<a href="mailto:bitquality@outlook.com">bitquality@outlook.com</a>`
+            `</li>`
+        `</ul>`
+        `<p>© Copyright &copy; BitQuality Technologies Ltd.</p>`
+
+    `</footer>`
+
+
+`</body>`
+
+`</html>`
