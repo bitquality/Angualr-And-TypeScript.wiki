@@ -13,3 +13,5 @@ The Angular documentation not only supports TypeScript as a first-class citizen 
 npm i -f -g npm@latest for windows in case above command doesnt work
 
 https://stackblitz.com/angular/ybavmknryok?file=app%2Fapp.module.ts
+
+https://github.com/jakubkaczmarek/ng-chrome-extension
