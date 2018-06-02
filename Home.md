@@ -14,4 +14,6 @@ npm i -f -g npm@latest for windows in case above command doesnt work
 
 https://stackblitz.com/angular/ybavmknryok?file=app%2Fapp.module.ts
 
+https://www.red-gate.com/simple-talk/dotnet/software-tools/developing-google-chrome-extension-using-angular-4/
+
 https://github.com/jakubkaczmarek/ng-chrome-extension
