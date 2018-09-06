@@ -54,4 +54,11 @@ exports.config = {
 };
 
 
-login-valid-data.feature
+**login-valid-data.feature**
+
+
+  @AL2-262-invalid-combination
+  Scenario: As an user, login
+    Given the login portal
+    when user is on login page
+    then user will login 
