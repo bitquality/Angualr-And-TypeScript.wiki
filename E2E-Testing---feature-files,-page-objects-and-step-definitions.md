@@ -100,3 +100,5 @@ export default class LoginPage {
 
 
 https://medium.com/@igniteram/e2e-testing-with-protractor-cucumber-using-typescript-564575814e4a
+
+https://www.sitepoint.com/bdd-javascript-cucumber-gherkin/
