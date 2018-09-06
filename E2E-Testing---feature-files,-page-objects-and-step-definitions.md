@@ -5,3 +5,8 @@ Running specifc feature file and tags:
 tags cli option:
 
 `tags cli option`
+
+`cucumberOpts: {
+         tags: '@Smoke or @Intgr'
+ }
+`
