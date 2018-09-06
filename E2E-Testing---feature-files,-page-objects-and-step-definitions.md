@@ -7,6 +7,6 @@ tags cli option:
 `tags cli option`
 
 `cucumberOpts: {
-         tags: '@Smoke or @Intgr'
+          tags: '(@Smoke or @Intgr) and (not @Regression)'
  }
 `
