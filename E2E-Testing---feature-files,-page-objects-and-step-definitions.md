@@ -1,0 +1,3 @@
+Running specifc feature file and tags:
+
+protractor conf.js --specs=feature-file-1.feature --tags=@onlyRunThis
