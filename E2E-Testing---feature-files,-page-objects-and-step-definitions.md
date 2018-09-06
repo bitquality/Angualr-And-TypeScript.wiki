@@ -81,3 +81,14 @@ When(/user is on login page/, () => {
   app.login(USER.loginid,USER.loginpassword);
 
 **login-valid-data.po.ts :**
+
+
+export default class LoginPage {
+  navigateTo() {
+    return browser.get('/login');
+  }
+
+  clickSigninButton() {
+    return element(by.id('signin')).click();
+  }
+}
