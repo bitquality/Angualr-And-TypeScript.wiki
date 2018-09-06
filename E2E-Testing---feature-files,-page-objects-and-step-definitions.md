@@ -80,6 +80,11 @@ Given(
 When(/user is on login page/, () => {
   app.login(USER.loginid,USER.loginpassword);
 
+Then('print message {string}', function(var1) {
+  // Write code here that turns the phrase above into concrete actions
+  return console.log('Hello Krishna', var1);
+});
+
 **login-valid-data.po.ts :**
 
 
