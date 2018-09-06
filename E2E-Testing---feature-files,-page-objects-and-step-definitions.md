@@ -14,8 +14,11 @@ tags cli option:
 `
 
 exports.config = {
+
   seleniumAddress: 'http://localhost:4444/wd/hub',
+
   specs: ['./e2e/features/*.feature'],
+
   capabilities: {
     browserName: 'chrome',
     chromeOptions: {
@@ -23,7 +26,9 @@ exports.config = {
     },
   },
 
+
   framework: 'custom',
+
   frameworkPath: require.resolve('protractor-cucumber-framework'),
 
   cucumberOpts: {
@@ -38,6 +43,7 @@ exports.config = {
     dryRun: false,
     compiler: [],
   },
+
   baseUrl: 'http://localhost:4200/',
 
   onPrepare() {
