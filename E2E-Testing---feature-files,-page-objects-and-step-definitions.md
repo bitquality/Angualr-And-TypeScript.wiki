@@ -92,3 +92,6 @@ export default class LoginPage {
     return element(by.id('signin')).click();
   }
 }
+
+
+https://medium.com/@igniteram/e2e-testing-with-protractor-cucumber-using-typescript-564575814e4a
