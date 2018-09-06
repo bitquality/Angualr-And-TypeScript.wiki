@@ -65,3 +65,19 @@ exports.config = {
     when user is on login page
 
     then user will login 
+
+**login-valid-data.steps.ts:**
+
+import loginPage from '../page-objects/pages/login-valid-data.po';
+
+let app: loginPage;
+
+
+Given(
+  () => app.navigateTo(),
+);
+
+When(/user is on login page/, () => {
+  app.login(USER.loginid,USER.loginpassword);
+
+**login-valid-data.po.ts :**
