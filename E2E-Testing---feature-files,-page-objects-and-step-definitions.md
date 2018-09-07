@@ -13,90 +13,101 @@ tags cli option:
  }
 `
 
-exports.config = {
+`exports.config = {`
 
-  seleniumAddress: 'http://localhost:4444/wd/hub',
+  `seleniumAddress: 'http://localhost:4444/wd/hub',`
 
-  specs: ['./e2e/features/*.feature'],
+  `specs: ['./e2e/features/*.feature'],`
 
-  capabilities: {
-    browserName: 'chrome',
-    chromeOptions: {
-      args: ['--disable-extensions'],
-    },
-  },
+  `capabilities: {`
+    `browserName: 'chrome',`
+    `chromeOptions: {`
+      `args: ['--disable-extensions'],`
+    `},`
+  `},`
 
 
-  framework: 'custom',
+  `framework: 'custom',`
 
-  frameworkPath: require.resolve('protractor-cucumber-framework'),
+  `frameworkPath: require.resolve('protractor-cucumber-framework'),`
 
-  cucumberOpts: {
-    require: ['./e2e/steps/*.ts'],
-    tags: ['@AL2-262-invalid-combination'],
-    strict: true,
-    format: [
-      // 'pretty',
-      // 'pretty: reports/summary.txt',
-      // 'json: reports/summary.json'
-    ],
-    dryRun: false,
-    compiler: [],
-  },
+  `cucumberOpts: {`
+    `require: ['./e2e/steps/*.ts'],`
+    `tags: ['@AL2-262-invalid-combination'],`
+    `strict: true,`
+    `format: [`
+      `// 'pretty',`
+      `// 'pretty: reports/summary.txt',`
+      `// 'json: reports/summary.json'`
+    `],`
+    `dryRun: false,`
+    `compiler: [],`
+  `},`
 
-  baseUrl: 'http://localhost:4200/',
+  `baseUrl: 'http://localhost:4200/',`
 
-  onPrepare() {
-    require('ts-node').register({
-      project: './e2e/tsconfig.e2e.json',
-    });
-  },
-};
+  `onPrepare() {`
+    `require('ts-node').register({`
+      `project: './e2e/tsconfig.e2e.json',`
+    `});`
+  `},`
+`};`
 
 
 **login-valid-data.feature**
 
-  @AL2-262-invalid-combination
+  `@AL2-262-invalid-combination`
 
-  Scenario: As an user, login
+  `Scenario: As an user, login`
 
-    Given the login portal
+    `Given the login portal`
 
-    when user is on login page
+    `when user is on login page`
 
-    then user will login 
+    `then user will login `
 
 **login-valid-data.steps.ts:**
 
-import loginPage from '../page-objects/pages/login-valid-data.po';
+`import LoginPage from '../page-objects/pages/login-valid-data.po';`
 
-let app: loginPage;
+`let loginPage: LoginPage;`
 
 
-Given(
-  () => app.navigateTo(),
-);
+`Given(`
+  `() => loginPage.navigateTo(),`
+`);`
 
-When(/user is on login page/, () => {
-  app.login(USER.loginid,USER.loginpassword);
+`When(/user is on login page/, () => {`
+  `loginPage.login(USER.loginid,USER.loginpassword);`
 
-Then('print message {string}', function(var1) {
-  // Write code here that turns the phrase above into concrete actions
-  return console.log('Hello Krishna', var1);
-});
+`Then('print message {string}', function(var1) {`
+  `// Write code here that turns the phrase above into concrete actions`
+  `return console.log('Hello Krishna', var1);`
+`});`
+
+
+`Then(/all subsequent pages should follow the experience in English/, () => {`
+  `loginPage`
+    `.getPrimaryHeaderLabelElement()`
+    `.getText()`
+    `.then(text => expect(text).to.equal('Welcome'));`
+
 
 **login-valid-data.po.ts :**
 
 
-export default class LoginPage {
-  navigateTo() {
-    return browser.get('/login');
-  }
+`export default class LoginPage {`
+  `navigateTo() {`
+    `return browser.get('/login');`
+  `}`
 
-  clickSigninButton() {
-    return element(by.id('signin')).click();
-  }
-}
+  `getPrimaryHeaderLabelElement(){`
+    `return element(by.id('headerlabel'));`
+  `}`
+  `clickSigninButton() {`
+    `return element(by.id('signin')).click();`
+  `}`
+`}`
 
 
 https://medium.com/@igniteram/e2e-testing-with-protractor-cucumber-using-typescript-564575814e4a
