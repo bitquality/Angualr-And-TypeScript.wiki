@@ -1,4 +1,4 @@
-Import JS into TypeScript:
+**Import JS into TypeScript:**
 
 write your JS file like this.
 
