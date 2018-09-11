@@ -113,3 +113,19 @@ tags cli option:
 https://medium.com/@igniteram/e2e-testing-with-protractor-cucumber-using-typescript-564575814e4a
 
 https://www.sitepoint.com/bdd-javascript-cucumber-gherkin/
+
+
+
+`Feature: Homepage`
+    `As a webiste user`
+    `I want to see a pretty homepage`
+
+`Scenario Outline: Homepage Display`
+    `Given I am on an ecommerce <website>`
+    `When I look at the content`
+    `Then I should see a swiper`
+
+`Examples: `
+`| Description | website             |`
+`| Local       | localhost:9000      |`
+`| Development | dev.mysite.com      |`
