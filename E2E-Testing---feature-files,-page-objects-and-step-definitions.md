@@ -1,3 +1,13 @@
+
+**npm run test:e2e**
+
+    "test": "ng test",
+
+**npm run web driver**
+
+`    "webdriver": "node_modules/protractor/bin/webdriver-manager start",`
+
+
 Running specifc feature file and tags:
 
 **Protractor Config:**
