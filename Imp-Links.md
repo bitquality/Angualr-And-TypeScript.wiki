@@ -6,3 +6,7 @@ https://angular.io/api/forms/FormGroup
 
 
 https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo
+
+Server side cache:
+
+https://medium.com/the-node-js-collection/simple-server-side-cache-for-express-js-with-node-js-45ff296ca0f0
