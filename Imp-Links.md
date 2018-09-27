@@ -13,3 +13,8 @@ https://medium.com/the-node-js-collection/simple-server-side-cache-for-express-j
 
 
 http://www.dell.com/content/topics/global.aspx/power/en/ps4q01_mulzer?c=us&l=en&cs=RC956904
+
+
+Reverse Proxy:
+
+https://www.nginx.com/resources/glossary/reverse-proxy-server/
